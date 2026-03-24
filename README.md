@@ -53,9 +53,4 @@ Inicialízala desde la misma terminal donde vas a arrancar el sistema:
 
 ## 📸 Screenshots
 
-*(Placeholder: Pega aquí la imagen de tu pantalla del UI Dashboard en funcionamiento)*
-
-<!-- 
-Ejemplo de inyección de screenshot genérico: 
-![Alt text](url-o-ruta-/-a-/-imagen.png) 
--->
+<img width="1365" height="597" alt="image" src="https://github.com/user-attachments/assets/5a00132b-87cd-40fd-bf06-515f71595835" />
