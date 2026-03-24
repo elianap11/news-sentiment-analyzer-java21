@@ -1,0 +1,17 @@
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\application\port\SentimentAnalyzer.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\application\usecase\DeleteAllNewsUseCase.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\application\usecase\GetAllNewsUseCase.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\application\usecase\ProcessNewsUseCase.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\domain\model\News.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\domain\model\Sentiment.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\domain\port\out\NewsExternalClientPort.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\domain\port\out\NewsRepositoryPort.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\in\web\dto\NewsRequestDTO.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\in\web\NewsController.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\out\ai\AiConfiguration.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\out\api\dto\ExternalNewsResponseDTO.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\out\api\NewsExternalClientAdapter.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\out\persistence\NewsEntity.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\out\persistence\NewsRepositoryAdapter.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\infrastructure\adapter\out\persistence\SpringDataNewsRepository.java
+C:\Users\eblon\.gemini\antigravity\scratch\news-sentiment-analysis\src\main\java\com\analisis\news\NewsApplication.java
